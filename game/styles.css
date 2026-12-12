@@ -93,7 +93,7 @@ body {
 /* ---- cards -------------------------------------------------------------- */
 .card {
   position: relative;
-  width: 168px; height: 236px;
+  width: 168px; height: 228px;
   background: linear-gradient(180deg, #fffaf0, #f7e8c3);
   border: 3px solid #8a6420;
   border-radius: 14px;
@@ -136,7 +136,7 @@ body {
 
 /* ---- combat ------------------------------------------------------------- */
 .combat-screen { display: flex; flex-direction: column; padding: 10px 22px 8px; }
-.combat-top { display: flex; align-items: flex-start; gap: 10px; min-height: 300px; }
+.combat-top { display: flex; align-items: flex-start; gap: 10px; min-height: 262px; }
 .queen-panel {
   width: 216px; text-align: center; background: rgba(56,34,10,0.82);
   border: 3px solid #b97e10; border-radius: 16px; padding: 8px 12px 12px;
@@ -172,8 +172,8 @@ body {
 .enemy.targetable { cursor: crosshair; }
 .enemy.targetable .enemy-art { filter: drop-shadow(0 0 14px rgba(198,58,46,0.85)); }
 .enemy.targetable:hover { transform: scale(1.04); }
-.enemy-art svg { width: 100%; height: 178px; }
-.enemy.boss .enemy-art svg { height: 206px; }
+.enemy-art svg { width: 100%; height: 154px; }
+.enemy.boss .enemy-art svg { height: 182px; }
 .enemy-name { font-size: 20px; font-weight: 900; color: #4a2c08; text-shadow: 0 1px 0 #ffe9a8; }
 .intent-badge {
   display: inline-block; background: #c63a2e; color: #fff; font-weight: 900;
@@ -199,7 +199,7 @@ body {
 }
 .end-turn-btn:hover { filter: brightness(1.12); }
 .hand-row { display: flex; align-items: flex-end; gap: 8px; margin-top: auto; }
-.hand { flex: 1; display: flex; justify-content: center; align-items: flex-end; min-height: 248px; }
+.hand { flex: 1; display: flex; justify-content: center; align-items: flex-end; min-height: 232px; padding-bottom: 6px; }
 .hand .card { margin: 0 -9px; }
 .pile {
   width: 84px; text-align: center; background: rgba(56,34,10,0.85);
@@ -230,7 +230,7 @@ body {
 
 /* ---- map ---------------------------------------------------------------- */
 .map-screen { text-align: center; }
-.comb-map { width: 1180px; height: 520px; }
+.comb-map { width: 1180px; height: 540px; }
 .road { stroke: #8a6420; stroke-width: 5; stroke-dasharray: 2 9; stroke-linecap: round; opacity: 0.75; }
 .road.walked { stroke: #4a7c3a; stroke-dasharray: none; opacity: 1; }
 .hex-cell polygon {

@@ -86,13 +86,15 @@
   function wolfArt(hue) {
     return svg(
       '<g transform="translate(100,86)">' +
-      '<ellipse cx="18" cy="6" rx="56" ry="32" fill="' + hue + '"/>' +
-      '<path d="M-30,-18 L-72,-34 L-64,-2 L-84,10 L-58,16 L-66,34 L-34,26 Z" fill="' + hue + '"/>' +
-      '<path d="M-58,-30 L-50,-54 L-38,-32 Z" fill="' + hue + '"/>' +
-      '<circle cx="-56" cy="-12" r="5" fill="#ffd94d"/>' +
-      '<path d="M-84,10 L-64,12 L-78,22 Z" fill="#e8e4da"/>' +
-      '<path d="M-24,32 L-30,58 M36,34 L42,58" stroke="' + hue + '" stroke-width="11" stroke-linecap="round"/>' +
-      '<path d="M72,-6 Q96,-26 92,-52" stroke="' + hue + '" stroke-width="13" fill="none" stroke-linecap="round"/>' +
+      '<ellipse cx="20" cy="8" rx="58" ry="32" fill="' + hue + '"/>' +
+      '<path d="M-28,-20 L-66,-30 L-92,-6 L-66,2 L-88,16 L-56,20 L-62,36 L-30,26 Z" fill="' + hue + '"/>' +
+      '<path d="M-56,-28 L-52,-56 L-36,-32 Z" fill="' + hue + '"/>' +
+      '<path d="M-34,-32 L-24,-56 L-14,-30 Z" fill="' + hue + '"/>' +
+      '<circle cx="-58" cy="-14" r="5" fill="#ffd94d"/>' +
+      '<path d="M-88,14 L-66,16 L-80,26 Z" fill="#e8e4da"/>' +
+      '<ellipse cx="-90" cy="-4" rx="7" ry="5" fill="#2e2e2e"/>' +
+      '<path d="M-22,34 L-28,60 M38,36 L44,60" stroke="' + hue + '" stroke-width="11" stroke-linecap="round"/>' +
+      '<path d="M74,-4 Q98,-24 94,-52" stroke="' + hue + '" stroke-width="13" fill="none" stroke-linecap="round"/>' +
       '</g>'
     );
   }
@@ -179,13 +181,15 @@
   function badgerArt(hue) {
     return svg(
       '<g transform="translate(100,88)">' +
-      '<ellipse cx="22" cy="4" rx="62" ry="38" fill="' + hue + '"/>' +
-      '<path d="M-34,-22 Q-78,-16 -84,10 Q-78,34 -40,34 L-24,10 Z" fill="#e8e4da"/>' +
-      '<path d="M-72,-14 Q-56,8 -66,30 L-50,32 Q-42,8 -52,-16 Z" fill="#2e2e2e"/>' +
-      '<circle cx="-58" cy="0" r="5" fill="#1a1a1a"/>' +
-      '<ellipse cx="-82" cy="16" rx="8" ry="6" fill="#1a1a1a"/>' +
-      '<path d="M-30,36 L-38,60 M48,38 L56,60" stroke="' + hue + '" stroke-width="14" stroke-linecap="round"/>' +
-      '<path d="M-48,58 L-58,66 M-38,60 L-44,70 M56,60 L50,70" stroke="#e8e4da" stroke-width="5" stroke-linecap="round"/>' +
+      '<ellipse cx="24" cy="2" rx="64" ry="40" fill="' + hue + '"/>' +
+      '<path d="M-38,-34 Q30,-52 84,-18 Q40,-30 -30,-14 Z" fill="#e8e4da"/>' +
+      '<path d="M-34,-24 Q-80,-20 -88,8 Q-84,36 -42,38 L-26,8 Z" fill="#e8e4da"/>' +
+      '<path d="M-74,-16 Q-58,8 -68,32 L-50,34 Q-42,8 -54,-18 Z" fill="#2e2e2e"/>' +
+      '<circle cx="-60" cy="-2" r="5.5" fill="#1a1a1a"/>' +
+      '<ellipse cx="-86" cy="14" rx="9" ry="7" fill="#1a1a1a"/>' +
+      '<path d="M-78,26 L-64,30 L-76,36 Z" fill="#ffffff"/>' +
+      '<path d="M-32,36 L-42,62 M50,38 L60,62" stroke="' + hue + '" stroke-width="15" stroke-linecap="round"/>' +
+      '<path d="M-52,60 L-64,70 M-40,63 L-48,74 M60,62 L54,74 M70,60 L68,72" stroke="#e8e4da" stroke-width="5.5" stroke-linecap="round"/>' +
       '</g>'
     );
   }

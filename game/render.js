@@ -126,7 +126,7 @@
 
   // ---- the honeycomb map ---------------------------------------------------
   function mapHtml(run, comb, currentId) {
-    const width = 1180, height = 520, size = 40;
+    const width = 1180, height = 540, size = 50;
     const available = {};
     for (const id of HF.availableCells(comb, currentId)) available[id] = true;
     let roads = '';
